@@ -4,6 +4,8 @@ UNDER CONSTRUCTION, at the meanwhile please refer to chat gpt, bing or google to
 
 For simple WSL 2 instances management, this [tool](https://github.com/bostrot/wsl2-distro-manager) is recommended.
 
+Basic [commands](https://learn.microsoft.com/en-us/windows/wsl/basic-commands)
+
 # Basic Provision
 
 # Multi Instance
