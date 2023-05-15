@@ -6,6 +6,8 @@ For simple WSL 2 instances management, this [tool](https://github.com/bostrot/ws
 
 Basic [commands](https://learn.microsoft.com/en-us/windows/wsl/basic-commands)
 
+Advanced [commands](https://learn.microsoft.com/en-us/windows/wsl/wsl-config)
+
 # Basic Provision
 
 # Multi Instance
