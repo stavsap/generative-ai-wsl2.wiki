@@ -11,5 +11,3 @@ Basic [commands](https://learn.microsoft.com/en-us/windows/wsl/basic-commands)
 Advanced [commands](https://learn.microsoft.com/en-us/windows/wsl/wsl-config)
 
 # Basic Provision
-
-# Multi Instance
